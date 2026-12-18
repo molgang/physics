@@ -1,0 +1,21 @@
+rank 1795 5174 score 33.62516
+100 33.78901 single cut % 1.448 equal cuts % 0.485
+15 34.88373 single cut % 10.438 equal cuts % 3.608
+3 36.23979 single cut % 20.12 equal cuts % 7.215
+1 36.81243 single cut % 23.79 equal cuts % 8.658
+(1, 1, 1) 33.96481
+(5, 5, 5) 35.39491
+(10, 10, 7) 36.95516
+(10, 10, 10) 37.36129
+(12, 12, 12) 38.21041
+affine candidates (-1 = X) 0 []
+target 33.78901 max CCX per pass with chemistry alone 3130 max Q DQI alone 893
+target 34.88373 max CCX per pass with chemistry alone 2552 max Q DQI alone 851
+target 36.81243 max CCX per pass with chemistry alone 1693 max Q DQI alone impossible (floor 840)
+target 37.5 max CCX per pass with chemistry alone 1428 max Q DQI alone impossible (floor 840)
+DQI Q 900 allowed R*T multiplier for top 15 0.89562
+DQI Q 893 allowed R*T multiplier for top 15 0.90972
+DQI Q 880 allowed R*T multiplier for top 15 0.93679
+DQI Q 860 allowed R*T multiplier for top 15 0.98087
+DQI Q 850 allowed R*T multiplier for top 15 1.00409
+DQI Q 840 allowed R*T multiplier for top 15 1.02814

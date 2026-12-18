@@ -1,0 +1,96 @@
+{
+  "scope": "unchanged official recover_words_from_circuits; full forward/reverse family; no chemical residual/Lambda recalculation",
+  "status": "PASS",
+  "vectors": 1219,
+  "shots_per_address": 64,
+  "shots": 78016,
+  "seed_policy": "default official initial_seed of canonical chemistry submission digest",
+  "chemistry_submission_digest": "5fa0737dbf495dc7fac59deaf2c5d54af97c8c12419ff41a5dc8558eb170347b",
+  "forward_reverse_mean_toffoli": 6448.0,
+  "brot": 7,
+  "batch_size": 5,
+  "members": [
+    {
+      "loader": 0,
+      "valid_words_sha256": "cda7c62ad2b1a253c533d24064dd964116b4de6eba180243e372962ceb601569",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 1,
+      "valid_words_sha256": "85889d3d41bcb9c8251acfc7ccf55338446b81a83eb2b8daa210d044c1e79da6",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 2,
+      "valid_words_sha256": "44180ee264ed379a05754bac9c39ccd8d62a2c6c5f0a59cccd4e5c59c5349999",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 3,
+      "valid_words_sha256": "5a0160d03d241e85b6876fd428c8db43da99f5393ed6ecbff17a766e769e0ffe",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 4,
+      "valid_words_sha256": "eb42cba3cda990dc7e38b1521897c5b4c46a23c633770422199a6ac16a42d4c0",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 5,
+      "valid_words_sha256": "04b8799fa945b647b14f10e081b41bcbf755a75fe8a9ea9df848a0dfed375e6c",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 6,
+      "valid_words_sha256": "528b38db1c9da1914976cb400a5839629c472dad218b12d995a389ccc28dd7f7",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 7,
+      "valid_words_sha256": "1ddfc9f0a3203d572f0f4b77cdb89b65aea98da78eef799a464eb59e2f75651a",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 8,
+      "valid_words_sha256": "db27a53b587ea36b70ca2166896dc463bcc06dca95a26773685529691378e6d3",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 9,
+      "valid_words_sha256": "fe6a2e8a79deb06f56ccdfc05f5851abd419d48248e390f503ae327ac1072e77",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 10,
+      "valid_words_sha256": "c242cbb47bac7f99f1131e5da1e9c7de6c6f1905e8ab44b842f79732db45d9b7",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 11,
+      "valid_words_sha256": "8a29a32a533eba6db3f5f042365b46c430050417e4996895adb034024e26b163",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 12,
+      "valid_words_sha256": "59c69cdb6c99f5d18afb970f45927d3112db2a25a6bf69dd1db4fed656de20a5",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 13,
+      "valid_words_sha256": "e61fad78cea60b3013e0cd13555fe48ca0ef9236958cc20a59b1c6766c4ca74d",
+      "matches_independent_reader": true
+    },
+    {
+      "loader": 14,
+      "valid_words_sha256": "bbe8c54e2c81ce76f3e8441d1b88851ab2acb5335863c66d0717730f4fb14c99",
+      "matches_independent_reader": true
+    }
+  ],
+  "wall_seconds": 110.97518217700417,
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "hashes": {
+    "kickmix.so": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+    "verifiers/dfthcsos/scoreinfra/circuits.py": "fc027b52fdcebe14404f403a089122485d097ed65d03e6d989623d620b1ab68c"
+  }
+}

@@ -4,6 +4,13 @@
 > zonder de handelsapp mee te slepen. Zie de MOLGANG-symbiosethesis voor de
 > volledige architectuurmotivatie.
 
+## Onderzoek naar quantumcompilatie
+
+Het afzonderlijke subproject [Verifieerbare quantumcompilatie](research/quantum-compilation/README.md)
+bevat de onderzoekspaper, een onafhankelijke controle van laadcircuits,
+vastgelegde meetresultaten en het experimentele slotplan. Het gebruikt geen
+onderdelen van de viscositeits- of riviermodellen.
+
 # MOLGANG Viscositeitslab
 
 Interactieve simulator van **roeren in staalslak-slib** (5 µm deeltjes,

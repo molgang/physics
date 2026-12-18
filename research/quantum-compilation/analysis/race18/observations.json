@@ -1,0 +1,51 @@
+{
+  "59569478": {
+    "ref": 59569478,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": "33.62516",
+    "description": "VQCC-06 Behouden | ECDSA-compiler v1/v2 verified PASS (all 3 verifiers) | own invsqrt_opt (60127.7266) + 3224-CCX angle_k_11 + 1e-6 BLAS-safe npz (244258991.93) | sha 1134325a64",
+    "date": "2026-12-08 22:53:50.420000"
+  },
+  "59536407": {
+    "ref": 59536407,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": "33.62509",
+    "description": "VQCC-05 Behouden | own invsqrt_opt (60127.7266, sha 1e3077c3) + maoxin123 3224-CCX angle_k_11 (f4c95d1e, Apache-2.0) + BLAS-safe npz | sha 399ecb3650",
+    "date": "2026-12-08 08:41:52.677000"
+  },
+  "59512295": {
+    "ref": 59512295,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": "33.62335",
+    "description": "VQCC-04 invsqrt minimax-rot | verifier PASS 60127.7266 (vs 60127.79) | sha1e3077c3",
+    "date": "2026-12-07 22:24:15.017000"
+  },
+  "59468334": {
+    "ref": 59468334,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": "30.17216",
+    "description": "VQCC-03 ACC1 diagnostic | full102400 PASS | expected30.17 below incumbent33.6234 | sha9efbd6f5",
+    "date": "2026-12-07 01:39:53.843000"
+  },
+  "59456051": {
+    "ref": 59456051,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": "33.62335",
+    "description": "QCC replicate evaluation 2026-12-06 | credited unchanged public baseline | SHA256 7aebf59d0fc00d263038114822648f4cc7e1129cd74b3e701e1ed72c23f8772b",
+    "date": "2026-12-06 19:30:52.097000"
+  },
+  "59313713": {
+    "ref": 59313713,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": "33.62340",
+    "description": "VQCC-01 first entry: public portfolio baseline (alexchilton/33-62-lb-which-circuits-survive-private-salt output; circuits goodpjw2008 33.62340; verifier PASS all 3 tasks); zip sha256 77364c1fdcf3ba5a",
+    "date": "2026-12-03 18:13:56.343000"
+  },
+  "59313697": {
+    "ref": 59313697,
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": "33.62335",
+    "description": "QCC credited public baseline | independent verifier checks | entry-001",
+    "date": "2026-12-03 18:13:28.170000"
+  }
+}

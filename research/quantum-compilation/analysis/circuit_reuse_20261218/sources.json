@@ -1,0 +1,76 @@
+{
+  "checked_on": "2026-12-18",
+  "repositories": [
+    {
+      "repo": "quantumlib/Qualtran",
+      "sha": "f559b12af459e7e97e6c6c382434431c03b903c9",
+      "date": "2026-11-12T17:57:54Z",
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "repo": "gmeuli/caterpillar",
+      "sha": "4c6f766cd0ffc62d37ab45edfe80c9f1eae44764",
+      "date": "2020-11-05T15:12:58Z",
+      "license": "MIT",
+      "default_branch": "master",
+      "archived": false
+    },
+    {
+      "repo": "eth-sri/Unqomp",
+      "sha": "9d7e885af1ebfdeab7e8059d13149aadeed8a6d6",
+      "date": "2021-04-01T09:38:58Z",
+      "license": "MIT",
+      "default_branch": "master",
+      "archived": false
+    },
+    {
+      "repo": "eclipse-qrisp/Qrisp",
+      "sha": "7298cfdb508ccffac3379ad041e6c32d1438426c",
+      "date": "2026-12-18T16:49:40Z",
+      "license": "EPL-2.0",
+      "default_branch": "main",
+      "archived": false
+    }
+  ],
+  "inspected_files": [
+    {
+      "repo": "quantumlib/Qualtran",
+      "path": "qualtran/bloqs/data_loading/qroam_clean.py",
+      "commit": "f559b12af459e7e97e6c6c382434431c03b903c9",
+      "blob": "246d4a534f52d5559982992ed8eb24d1b3e02856",
+      "line_count": 581
+    },
+    {
+      "repo": "quantumlib/Qualtran",
+      "path": "qualtran/bloqs/data_loading/select_swap_qrom.py",
+      "commit": "f559b12af459e7e97e6c6c382434431c03b903c9",
+      "blob": "0bfc92876f90b2bacca5f876b63a289a7f9eb9fc",
+      "line_count": 554
+    },
+    {
+      "repo": "gmeuli/caterpillar",
+      "path": "include/caterpillar/synthesis/strategies/pebbling_mapping_strategy.hpp",
+      "commit": "4c6f766cd0ffc62d37ab45edfe80c9f1eae44764",
+      "blob": "697a10b22bafd41b1e670d4d8685a4c4b64deb04",
+      "line_count": 97
+    },
+    {
+      "repo": "eth-sri/Unqomp",
+      "path": "unqomp/uncomputation.py",
+      "commit": "9d7e885af1ebfdeab7e8059d13149aadeed8a6d6",
+      "blob": "b39f34b23afb7c65274a71c0c5ce084700a9ff76",
+      "line_count": 75
+    },
+    {
+      "repo": "eclipse-qrisp/Qrisp",
+      "path": "src/qrisp/permeability/qc_transformations/qc_parallelization.py",
+      "commit": "7298cfdb508ccffac3379ad041e6c32d1438426c",
+      "blob": "471a8f5a13da4f4eab2e40b1aa283333205d5017",
+      "line_count": 246
+    }
+  ],
+  "copied_source_code": false,
+  "executed_third_party_code": false
+}

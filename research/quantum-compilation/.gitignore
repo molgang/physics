@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+paper/v05/qa/
+*.kmb
+*.npz
+*.zip
+*.so

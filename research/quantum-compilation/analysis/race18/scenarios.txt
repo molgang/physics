@@ -1,0 +1,5 @@
+basis {} 33.62516
+alleen breedte theoretisch {'q': 840} 35.20788
+eerste stap {'q': 893, 'loaders': 3130} 33.96685
+combinatie {'q': 880, 'rt': 0.98, 'inv': 0.97, 'loaders': 3000} 35.12643
+ambitie {'q': 870, 'rt': 0.93, 'inv': 0.93, 'loaders': 2700} 37.13531

@@ -1,0 +1,45 @@
+{
+  "version": "0.5",
+  "date": "2026-12-18",
+  "pages": 22,
+  "parent_v04_text_sha256": "41a0286e207a458d8854ce1dbedb24c0668efba07a9469e1df20f2d3c80a4554",
+  "paper_sha256": "2a891cb1c6a076f1cdfebdddc507f91b696c31e33a5a91da5006ee1b2f460bca",
+  "pdf_sha256": "d5bea5af88eec607f0a0ef29f5c6db869b72ad7aa8dcf37e4544f5b73bb744f3",
+  "page_end_y": [
+    206.0,
+    156.2,
+    158.4,
+    192.8,
+    198.6,
+    225.4,
+    186.2,
+    172.4,
+    136.9,
+    171.6,
+    118.0,
+    145.7,
+    162.5,
+    120.0,
+    116.4,
+    134.2,
+    156.7,
+    181.4,
+    332.7,
+    98.2,
+    86.6,
+    137.2
+  ],
+  "new_appendices": [
+    "C",
+    "D",
+    "D2",
+    "E",
+    "F",
+    "G"
+  ],
+  "fonts": {
+    "body": "Georgia.ttf",
+    "sans": "Arial.ttf",
+    "bold": "Arial Bold.ttf"
+  }
+}

@@ -1,0 +1,85 @@
+# Verifieerbare quantumcompilatie
+
+Onderzoek naar hergebruik, metingen en kosten in de drie taken van de
+[Google Quantum AI-wedstrijd op Kaggle](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview).
+Deze module staat los van de runtime van het MOLGANG-viscositeitslab.
+Stand: 18 december 2026.
+
+- [Onderzoekspaper 0.5, PDF, 22 pagina's](paper/v05/VQCC_v05.pdf)
+- [Volledige bewerkbare hoofdtekst](paper/v05/paper.md)
+- [Nieuwe architectuur- en bewijsbijdrage](paper/v05/addendum.md)
+- [Vijfplaatsenplan, vastgelegd op agents.vqcc #12](analysis/circuit_reuse_20261218/SUBMISSION_PLAN_2026-12-18.md)
+- [Broncode en bewijs van de laadcircuittest](analysis/circuit_reuse_20261218/README.md)
+
+## Wat is gemeten?
+
+De vastgelegde VQCC-06-ouder heeft een historische publieke score **33,62516**.
+Dit werk levert een controle en een begrensd nulresultaat. Er is geen nieuwe
+verbeterde inzending gemaakt.
+
+| Controle | Uitkomst |
+|---|---|
+| Eigen KMB-lezer | Alle 15 laders; 591.395 instructies |
+| Geldig adresdomein | Alle 1.219 adressen, met geketende woordregisters |
+| Symbolische fase | Alle HMR-uitkomsten in de ondersteunde voorwaartse gatefamilie |
+| Rechtstreeks affine hergebruik van een bestaand CCX-product | 0 kandidaten; telling blijft 3.224 CCX per doorgang |
+| Officiële woordteruglezing op node2 | PASS, 78.016 shots, inclusief de omgekeerde keten |
+| Onafhankelijke woordvergelijking | Alle 15 hashes exact gelijk |
+| Gerichte regressie- en foutinjectiecontroles | 10 geslaagd, inclusief een coherente vier-qubitsimulatie |
+
+De officiële kruiscontrole berekent de chemische residuen en normalisatie
+niet opnieuw. De eigen fasecontrole certificeert geen omgekeerde meettakken,
+willekeurige woordregisterinvoer of gedrag buiten de geldige adresruimte.
+Het resultaat bewijst geen ondergrens voor alle mogelijke circuits.
+
+De optionele extra NPZ-tabel `angle_words` verschilt op 1.246 waarden van de
+werkelijk geladen woorden. De officiële verifier negeert die metadata. Nieuwe
+compilatie moet daarom de teruggelezen woorden als referentie nemen.
+
+## Uitvoeren zonder wedstrijdarchieven
+
+Vanuit de repositoryroot, met Python 3.11+ en NumPy:
+
+```bash
+python3 -m unittest discover -s research/quantum-compilation/analysis/circuit_reuse_20261218 -p 'test_*.py' -v
+python3 research/quantum-compilation/analysis/circuit_reuse_20261218/qroam_screen.py
+python3 research/quantum-compilation/analysis/race18/budget.py
+```
+
+Voor de volledige ouderanalyse is het afzonderlijk verkregen, exact passende
+VQCC-06-archief nodig. De repository bevat uitsluitend de inventaris en hashes:
+
+```bash
+python3 research/quantum-compilation/analysis/circuit_reuse_20261218/audit.py \
+  --archive /pad/naar/submission.zip \
+  --baseline research/quantum-compilation/analysis/race18/baseline.json \
+  --inventory research/quantum-compilation/analysis/race18/loaders.csv \
+  --out /tmp/vqcc-audit.json
+```
+
+`crosscheck_official.py` vraagt daarnaast de rechtmatig verkregen officiële
+wedstrijdsimulator en verifiercode. Hij roept de officiële woordcontrole
+ongewijzigd aan. Er worden geen wedstrijddata, circuitarchieven of
+simulatorbinaries meegeleverd.
+
+De PDF opnieuw bouwen vraagt ReportLab, PyMuPDF en Georgia/Arial op macOS
+of DejaVu op Linux:
+
+```bash
+python3 research/quantum-compilation/paper/v05/build.py
+```
+
+De gepubliceerde opmaak is op macOS gecontroleerd. Andere fonts kunnen de
+opmaak en PDF-hash wijzigen; het script stopt bij te volle pagina's.
+De map `paper/v04` is een bewaarde bronsnapshot met aanvullende rekenhulpen.
+
+## Herkomst en grenzen
+
+[sources.json](analysis/circuit_reuse_20261218/sources.json) legt de geraadpleegde
+GitHub-bronnen vast op commit en blob. De code van Qualtran, Caterpillar,
+Unqomp en Qrisp is onderzocht, niet opgenomen of uitgevoerd. De QROAM-prijs
+is een berekening met een bronformule, geen gecompileerd vervangingscircuit.
+
+Credits van de oorspronkelijke circuitlijn staan in [NOTICE.md](NOTICE.md).
+De bijdrage hier bestaat uit de eigen lezer, analyse, controles en papertekst.
+De paper is een onderzoekstekst zonder peerreview.

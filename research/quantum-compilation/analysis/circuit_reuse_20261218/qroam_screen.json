@@ -1,0 +1,48 @@
+{
+  "source": "Qualtran QROAMClean qroam_cost, commit f559b12af459e7e97e6c6c382434431c03b903c9",
+  "N": 1219,
+  "bits": 35,
+  "cap": 128,
+  "source_formula": "N/K + b*(K-1)",
+  "continuous_relaxation_minimum": 378.11015480135563,
+  "minimum_interpretation": "minimum of this generic formula only; not a lower bound for arbitrary table-specific circuits",
+  "rows": [
+    {
+      "block": 1,
+      "data_register_width_lower_bound": 46,
+      "fits_width_even_before_extra_scratch": true,
+      "relaxed_forward_cost": 1219.0,
+      "ceiled_forward_estimate": 1219
+    },
+    {
+      "block": 2,
+      "data_register_width_lower_bound": 81,
+      "fits_width_even_before_extra_scratch": true,
+      "relaxed_forward_cost": 644.5,
+      "ceiled_forward_estimate": 645
+    },
+    {
+      "block": 4,
+      "data_register_width_lower_bound": 151,
+      "fits_width_even_before_extra_scratch": false,
+      "relaxed_forward_cost": 409.75,
+      "ceiled_forward_estimate": 410
+    },
+    {
+      "block": 8,
+      "data_register_width_lower_bound": 291,
+      "fits_width_even_before_extra_scratch": false,
+      "relaxed_forward_cost": 397.375,
+      "ceiled_forward_estimate": 398
+    },
+    {
+      "block": 16,
+      "data_register_width_lower_bound": 571,
+      "fits_width_even_before_extra_scratch": false,
+      "relaxed_forward_cost": 601.1875,
+      "ceiled_forward_estimate": 602
+    }
+  ],
+  "compiled": false,
+  "officially_verified": false
+}

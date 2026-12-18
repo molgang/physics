@@ -1,0 +1,4 @@
+*.pdf binary
+# Preserve recorded inventories and measurement logs byte for byte.
+analysis/race18/loaders.csv -whitespace
+analysis/race18/width.txt -whitespace
