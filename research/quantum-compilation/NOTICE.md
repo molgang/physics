@@ -20,3 +20,10 @@ deze module kent daaraan geen andere rechten toe en bundelt hun code niet.
 Alle publieke scores zijn historische waarnemingen. Lokale kostenprojecties,
 volledige officiële verificatie, losse woordcontrole en symbolische eigen
 controles worden afzonderlijk aangeduid.
+
+De componentproef van 18–19 december combineert een inversecomponent uit
+de publieke Kaliden Aiarys-lijn met het coherente v5-chemiepakket van
+maoxin123. De volledige meegeleverde upstreamverklaringen en Apache-2.0-
+licentie staan in `evidence/slots_20261218/credits/`. Deze verbeterde
+componenten zijn geen eigen circuitinnovatie. De eigen affine-paarproef
+vond nul toepasbare vensters in de onderzochte chemieladers.

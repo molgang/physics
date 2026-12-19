@@ -1,0 +1,8 @@
+{
+  "message": "Successfully submitted to Google Quantum AI - Verifiable Quantum Circuit Compilation",
+  "ref": 60101080,
+  "label": "VQCC09IC",
+  "archive_sha256": "5c3910d97474f459effa90cfcb4fb33bea1ffd0e63bf9269a18e5bffe94598c8",
+  "competition": "google-verifiable-quantum-circuit-compilation",
+  "submitted_utc": "2026-12-19T07:51:23.953268+00:00"
+}

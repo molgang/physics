@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-12-18T21:23:52.805180+00:00",
+  "parent_submission": 59569478,
+  "parent_public_score": 33.62516,
+  "assumption": "Same DQI cost and evaluation context; predicted public changes are conditional, not observed scores",
+  "parent_costs": {
+    "invsqrt": 60127.72656482887,
+    "dfthcsos": 244258991.92905506
+  },
+  "candidates": {
+    "VQCC07I": {
+      "component_costs": {
+        "invsqrt": 60076.02695518964,
+        "dfthcsos": 244258991.92905506
+      },
+      "relative_cost_product": 0.9991401702244058,
+      "projected_public_score_if_other_costs_equal": 33.63480283258373,
+      "projected_delta": 0.009642832583729444
+    },
+    "VQCC08C": {
+      "component_costs": {
+        "invsqrt": 60127.72656482887,
+        "dfthcsos": 244114635.97508946
+      },
+      "relative_cost_product": 0.9994090045454395,
+      "projected_public_score_if_other_costs_equal": 33.63178671665074,
+      "projected_delta": 0.0066267166507358866
+    },
+    "VQCC09IC": {
+      "component_costs": {
+        "invsqrt": 60076.02695518964,
+        "dfthcsos": 244114635.97508946
+      },
+      "relative_cost_product": 0.9985496829253343,
+      "projected_public_score_if_other_costs_equal": 33.641431449606664,
+      "projected_delta": 0.016271449606662713
+    }
+  }
+}

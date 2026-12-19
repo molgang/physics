@@ -1,0 +1,18 @@
+{
+  "checked_utc": "2026-12-19T07:54:44.632847+00:00",
+  "submission_history_readback": [
+    {
+      "ref": 60101080,
+      "date": "2026-12-19 07:51:22.507000",
+      "status": "SubmissionStatus.PENDING",
+      "public_score": ""
+    },
+    {
+      "ref": 59569478,
+      "date": "2026-12-08 22:53:50.420000",
+      "status": "SubmissionStatus.COMPLETE",
+      "public_score": "33.62516"
+    }
+  ],
+  "source": "authenticated Kaggle submissions API; no public score inferred from local cost"
+}

@@ -1,0 +1,86 @@
+{
+  "inverse": {
+    "source": "https://www.kaggle.com/code/kalidenaiarys/vqcc-33-64318-lb-seven-controls-dfthc-refit",
+    "notebook_sha256": "200eadf26262afe3c902beb72ff8796a8361a62b09ebf8a160cf82549de685ae",
+    "component_sha256": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
+    "source_code_executed": false
+  },
+  "chemistry": {
+    "source": "https://www.kaggle.com/code/maoxin123/qcc-33-632-3-220-ccx-chemistry-loader",
+    "source_notebook_sha256": "07f4f0572b2cda4eb4385484d23e2fcd46c82a1898e9ae6a076f201a8c5fe3c9",
+    "source_version_claim": "v5",
+    "license": "Apache-2.0 as declared in the inspected notebook",
+    "source_code_executed": false,
+    "bundle_sha256": "8ad8ecbd7ce0f61abeaaae849d93c7ce86a9a7ac509bf2d6f2321f3eca1a5d01",
+    "base_npz_sha256": "9868aa694cf6d3145ddeb2a1976e61725595bfbf69957fc1a2d5d1aed2020f2c",
+    "combined_arrays_sha256": "bbe4571c76f7ae47659b7918d80fcec8860fa6ae5ad0813b5537fd9ac2c7d6f2",
+    "members": {
+      "angle_k_0.kmb": {
+        "sha256": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+        "bytes": 461984
+      },
+      "angle_k_1.kmb": {
+        "sha256": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+        "bytes": 461260
+      },
+      "angle_k_10.kmb": {
+        "sha256": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+        "bytes": 327237
+      },
+      "angle_k_11.kmb": {
+        "sha256": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+        "bytes": 460957
+      },
+      "angle_k_12.kmb": {
+        "sha256": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+        "bytes": 341666
+      },
+      "angle_k_13.kmb": {
+        "sha256": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+        "bytes": 326757
+      },
+      "angle_k_14.kmb": {
+        "sha256": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+        "bytes": 326605
+      },
+      "angle_k_2.kmb": {
+        "sha256": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+        "bytes": 338560
+      },
+      "angle_k_3.kmb": {
+        "sha256": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+        "bytes": 330913
+      },
+      "angle_k_4.kmb": {
+        "sha256": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+        "bytes": 334041
+      },
+      "angle_k_5.kmb": {
+        "sha256": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+        "bytes": 460897
+      },
+      "angle_k_6.kmb": {
+        "sha256": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+        "bytes": 341278
+      },
+      "angle_k_7.kmb": {
+        "sha256": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+        "bytes": 463886
+      },
+      "angle_k_8.kmb": {
+        "sha256": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+        "bytes": 338912
+      },
+      "angle_k_9.kmb": {
+        "sha256": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+        "bytes": 330782
+      },
+      "submission.npz": {
+        "sha256": "b324f7ea853eea2a1cbb56e799875edd67be472b9c05e495bc257370499433cb",
+        "bytes": 1855560
+      }
+    },
+    "official_verification": "pending",
+    "submitted": false
+  }
+}

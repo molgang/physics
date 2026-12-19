@@ -1,0 +1,23 @@
+{
+  "task": "invsqrt",
+  "started_utc": "2026-12-18T21:11:33.927721+00:00",
+  "returncode": 0,
+  "wall_seconds": 516.429432363002,
+  "result": {
+    "status": "PASS",
+    "score": 60127.72656482887,
+    "toffoli_equivalent": 1670.2146268008019,
+    "toffoli_count": 1433.2489099681438,
+    "max_toffoli_count": 1762,
+    "t_count": 4.499705082645274,
+    "rotation_count": 33.0,
+    "rotation_eps": 3.0347144704407255e-13,
+    "num_qubits": 36,
+    "reaction_depth": 1640,
+    "num_ops": 35426,
+    "verified_shots": 200540928,
+    "worst_error_over_tolerance": 0.9988234118045383,
+    "worst_x": 484,
+    "circuit_sha256": "1e3077c34b0888390dbaeff60eda4748d7e47a14359cff04137bda3495743019"
+  }
+}

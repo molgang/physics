@@ -1,0 +1,113 @@
+{
+  "family": "pairs separated by affine gates; common target not touched in the middle",
+  "scope": "global Boolean permutation identity; measurement and phase gates are barriers",
+  "applied": false,
+  "loaders": {
+    "angle_k_0.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 178,
+        "same_target": 20
+      },
+      "certificates": []
+    },
+    "angle_k_1.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 177,
+        "same_target": 11
+      },
+      "certificates": []
+    },
+    "angle_k_2.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 203,
+        "same_target": 35
+      },
+      "certificates": []
+    },
+    "angle_k_3.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 198,
+        "same_target": 42
+      },
+      "certificates": []
+    },
+    "angle_k_4.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 203,
+        "same_target": 31
+      },
+      "certificates": []
+    },
+    "angle_k_5.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 177,
+        "same_target": 13
+      },
+      "certificates": []
+    },
+    "angle_k_6.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 203,
+        "same_target": 47
+      },
+      "certificates": []
+    },
+    "angle_k_7.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 177,
+        "same_target": 22
+      },
+      "certificates": []
+    },
+    "angle_k_8.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 203,
+        "same_target": 30
+      },
+      "certificates": []
+    },
+    "angle_k_9.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 197,
+        "same_target": 41
+      },
+      "certificates": []
+    },
+    "angle_k_10.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 197,
+        "same_target": 36
+      },
+      "certificates": []
+    },
+    "angle_k_11.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 175,
+        "same_target": 17
+      },
+      "certificates": []
+    },
+    "angle_k_12.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 203,
+        "same_target": 42
+      },
+      "certificates": []
+    },
+    "angle_k_13.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 197,
+        "same_target": 39
+      },
+      "certificates": []
+    },
+    "angle_k_14.kmb": {
+      "counts": {
+        "consecutive_ccx_pairs": 197,
+        "same_target": 30
+      },
+      "certificates": []
+    }
+  },
+  "candidates": 0
+}

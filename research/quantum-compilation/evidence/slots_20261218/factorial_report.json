@@ -1,0 +1,71 @@
+{
+  "scope": "local official task costs; not public Kaggle results",
+  "entries": {
+    "parent": {
+      "costs": {
+        "invsqrt": 60127.72656482887,
+        "dqi": 306423123329.58777,
+        "dfthcsos": 244258991.92905506
+      },
+      "local_projected_score": 33.57386991080846
+    },
+    "VQCC07I": {
+      "status": "all_official_checks_pass",
+      "costs": {
+        "invsqrt": 60076.02695518964,
+        "dfthcsos": 244258991.92905506,
+        "dqi": 306423123329.58777
+      },
+      "dqi_evidence_reused": true,
+      "dqi_evidence_source": "VQCC09IC",
+      "local_projected_score": 33.58349803471145,
+      "local_delta_vs_parent": 0.009628123902984953,
+      "same_dqi_sample_result_as_parent": true,
+      "task_cost_ratios": {
+        "invsqrt": 0.9991401702244058,
+        "dqi": 1.0,
+        "dfthcsos": 1.0
+      },
+      "public_score": null
+    },
+    "VQCC08C": {
+      "status": "all_official_checks_pass",
+      "costs": {
+        "invsqrt": 60127.72656482887,
+        "dfthcsos": 244114635.97508946,
+        "dqi": 306423123329.58777
+      },
+      "dqi_evidence_reused": true,
+      "dqi_evidence_source": "VQCC09IC",
+      "local_projected_score": 33.580486519406534,
+      "local_delta_vs_parent": 0.00661660859807256,
+      "same_dqi_sample_result_as_parent": true,
+      "task_cost_ratios": {
+        "invsqrt": 1.0,
+        "dqi": 1.0,
+        "dfthcsos": 0.9994090045454395
+      },
+      "public_score": null
+    },
+    "VQCC09IC": {
+      "status": "all_official_checks_pass",
+      "costs": {
+        "invsqrt": 60076.02695518964,
+        "dfthcsos": 244114635.97508946,
+        "dqi": 306423123329.58777
+      },
+      "dqi_evidence_reused": false,
+      "dqi_evidence_source": "VQCC09IC",
+      "local_projected_score": 33.59011654078299,
+      "local_delta_vs_parent": 0.01624662997452475,
+      "same_dqi_sample_result_as_parent": true,
+      "task_cost_ratios": {
+        "invsqrt": 0.9991401702244058,
+        "dqi": 1.0,
+        "dfthcsos": 0.9994090045454395
+      },
+      "public_score": null
+    }
+  },
+  "log_interaction": -4.440892098500626e-16
+}

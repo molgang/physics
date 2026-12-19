@@ -3,19 +3,28 @@
 Onderzoek naar hergebruik, metingen en kosten in de drie taken van de
 [Google Quantum AI-wedstrijd op Kaggle](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/overview).
 Deze module staat los van de runtime van het MOLGANG-viscositeitslab.
-Stand: 18 december 2026.
+Stand: 19 december 2026.
 
-- [Onderzoekspaper 0.5, PDF, 22 pagina's](paper/v05/VQCC_v05.pdf)
-- [Volledige bewerkbare hoofdtekst](paper/v05/paper.md)
-- [Nieuwe architectuur- en bewijsbijdrage](paper/v05/addendum.md)
-- [Vijfplaatsenplan, vastgelegd op agents.vqcc #12](analysis/circuit_reuse_20261218/SUBMISSION_PLAN_2026-12-18.md)
+- [Onderzoekspaper 0.6, PDF, 26 pagina's](paper/v06/VQCC_v06.pdf)
+- [Volledige bewerkbare hoofdtekst](paper/v06/paper.md)
+- [Nieuwe componentproef en afwijkend verloop](paper/v06/addendum.md)
+- [Meetrapport en broncode van de componentproef](analysis/slots_20261218/README.md)
+- [Historisch vijfplaatsenplan van 18 december, agents.vqcc #12](analysis/circuit_reuse_20261218/SUBMISSION_PLAN_2026-12-18.md)
 - [Broncode en bewijs van de laadcircuittest](analysis/circuit_reuse_20261218/README.md)
 
 ## Wat is gemeten?
 
 De vastgelegde VQCC-06-ouder heeft een historische publieke score **33,62516**.
-Dit werk levert een controle en een begrensd nulresultaat. Er is geen nieuwe
-verbeterde inzending gemaakt.
+De nieuwe combinatie **VQCC09IC** is op 19 december om 07:51 UTC ontvangen
+als **60101080**; de eerste status was **PENDING**, zonder publieke score.
+De [vastgelegde status](evidence/slots_20261218/release_status.json) bewaart
+de geauthenticeerde teruglezing. De inverse- en chemiekosten dalen lokaal
+met respectievelijk 0,085983% en 0,059100%; drie volledige officiële lokale
+taakcontroles slagen. De verbeterde componenten zijn gecrediteerde publieke
+circuits. De eigen meerpoortproef leverde nul toepasbare herschrijvingen op.
+Er is één nieuwe inzending verstuurd; de losse varianten blijven lokale ablaties.
+
+De onderstaande laadcircuittest is het afzonderlijke resultaat van versie 0.5:
 
 | Controle | Uitkomst |
 |---|---|
@@ -42,6 +51,7 @@ Vanuit de repositoryroot, met Python 3.11+ en NumPy:
 
 ```bash
 python3 -m unittest discover -s research/quantum-compilation/analysis/circuit_reuse_20261218 -p 'test_*.py' -v
+python3 -m unittest discover -s research/quantum-compilation/analysis/slots_20261218 -p 'test_*.py' -v
 python3 research/quantum-compilation/analysis/circuit_reuse_20261218/qroam_screen.py
 python3 research/quantum-compilation/analysis/race18/budget.py
 ```
@@ -66,12 +76,13 @@ De PDF opnieuw bouwen vraagt ReportLab, PyMuPDF en Georgia/Arial op macOS
 of DejaVu op Linux:
 
 ```bash
-python3 research/quantum-compilation/paper/v05/build.py
+python3 research/quantum-compilation/paper/v06/build.py
 ```
 
 De gepubliceerde opmaak is op macOS gecontroleerd. Andere fonts kunnen de
 opmaak en PDF-hash wijzigen; het script stopt bij te volle pagina's.
 De map `paper/v04` is een bewaarde bronsnapshot met aanvullende rekenhulpen.
+De gepubliceerde [versie 0.5](paper/v05/VQCC_v05.pdf) blijft behouden.
 
 ## Herkomst en grenzen
 
@@ -80,6 +91,7 @@ GitHub-bronnen vast op commit en blob. De code van Qualtran, Caterpillar,
 Unqomp en Qrisp is onderzocht, niet opgenomen of uitgevoerd. De QROAM-prijs
 is een berekening met een bronformule, geen gecompileerd vervangingscircuit.
 
-Credits van de oorspronkelijke circuitlijn staan in [NOTICE.md](NOTICE.md).
+Credits van de oorspronkelijke circuitlijn staan in [NOTICE.md](NOTICE.md)
+en de [volledige aanvullende bronverklaringen](evidence/slots_20261218/credits).
 De bijdrage hier bestaat uit de eigen lezer, analyse, controles en papertekst.
 De paper is een onderzoekstekst zonder peerreview.
